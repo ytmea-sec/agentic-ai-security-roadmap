@@ -1,0 +1,21 @@
+print("=====     CREATEUR DE PROFIL YTMEA    =====")
+print("")
+nom = input("Entre ton nom de Hacker : ")
+age = input("Entre ton age : ")
+ville = input("Entre le nom de ton QG : ")
+Passion = input("Entre ton metier de reve : ")
+
+print("")
+
+print("==========  TA CARTE YTMEA  ==========")
+print("")
+print("")
+print(f"Pseudo de Hacker : {nom}")
+print(f"Age : {age} ans")
+print(f"Ton QG est : {ville}")
+print(f"Ta passion : {Passion}")
+
+print("")
+print("==========================================")
+print("")
+print(f"Bienvenue dans la team : {nom}")
